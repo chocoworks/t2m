@@ -1,0 +1,1 @@
+java -Xmx500M -cp ".\antlr\tools\antlr-4.13.2-complete.jar;%CLASSPATH%" org.antlr.v4.Tool -Dlanguage=Go -no-visitor -o "parser\gen" -package gen antlr\*.g4
